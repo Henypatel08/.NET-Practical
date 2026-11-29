@@ -1,6 +1,35 @@
-**/bin/
-**/obj/
+
+# Visual Studio and .NET temporary files
+.vs/
 **/.vs/
-**/packages/
+bin/
+**/bin/
+obj/
+**/obj/
+Debug/
+Release/
+
+# User-specific files
 *.user
 *.suo
+*.userosscache
+*.sln.docstates
+
+# NuGet packages
+/packages/
+**/packages/
+
+# Solution file at repository root
+/P_11.sln
+
+# Build outputs
+*.pdb
+*.cache
+*.log
+
+# Environment and secrets
+.env
+
+# Windows and macOS
+Thumbs.db
+.DS_Store
